@@ -37,7 +37,9 @@ Simulate a phishing attack in a safe lab to show how it works and help people re
 
 The tool in use — the campaign setup and the live results dashboard. Personal data (addresses, emails, participant details) is redacted.
 
-[Watch the demo video](gophish-demo.mp4)
+https://github.com/user-attachments/assets/69d74512-a345-4f5c-a9c7-bcbe04229e1f
+
+[Download the demo video](gophish-demo.mp4)
 
 ## Documentation
 
