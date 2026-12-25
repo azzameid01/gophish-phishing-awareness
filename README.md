@@ -2,7 +2,7 @@
 
 Course project for IS1388 (Cybersecurity), College of Computer and Information Sciences, IMSIU. Built by a team of three.
 
-> **For education only.** This lab was built for a controlled awareness exercise. Never send phishing emails to anyone without written authorization and consent.
+> **Note — training and awareness only.** The sole purpose of this project is to increase users' security awareness by helping them recognize and report phishing emails. It was run as a controlled exercise with consenting participants and is not intended to harm, deceive, or steal from anyone. Never send phishing emails to anyone without written authorization and consent.
 
 ## Goal
 
