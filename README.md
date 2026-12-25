@@ -33,6 +33,10 @@ Simulate a phishing attack in a safe lab to show how it works and help people re
 - A link that goes somewhere other than what its text says
 - A request for your password or other private details
 
+## Demo
+
+`gophish-demo.mp4` shows the tool in use — the campaign setup and the live results dashboard. Personal data (addresses, emails, participant details) is redacted.
+
 ## Documentation
 
 - [Methodology](docs/methodology.md) — planning, lab setup, campaign components and results
