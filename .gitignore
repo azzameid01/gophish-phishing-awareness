@@ -1,0 +1,9 @@
+# GoPhish data and secrets
+gophish.db
+config.json
+*.crt
+*.key
+*.pem
+*.log
+*.csv
+.env
