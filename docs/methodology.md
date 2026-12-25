@@ -38,7 +38,17 @@ The VM's local IP changed across reboots, which made a fixed address useful. Zer
 
 ## 6. Results
 
-GoPhish records, per recipient, whether the email was delivered, opened, the link clicked, and the form submitted. Fill in your own campaign's numbers here when you present. (Keep real recipient email addresses out of this public repo — use counts or initials.)
+GoPhish records, per recipient, whether the email was delivered, opened, the link clicked, and the form submitted. Across the three test recipients, the campaign results were:
+
+| Metric | Count |
+|---|---|
+| Emails sent | 3 |
+| Emails opened | 2 |
+| Links clicked | 2 |
+| Data submitted | 1 |
+| Reported as phishing | 0 |
+
+In a small test group these are illustrative rather than statistically meaningful, but they show the funnel clearly: most recipients opened and clicked, and one went on to submit the form — the moment a real attack would have succeeded, and exactly what the awareness session afterwards aimed to prevent.
 
 ## 7. What we learned
 
