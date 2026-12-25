@@ -33,6 +33,12 @@ Simulate a phishing attack in a safe lab to show how it works and help people re
 - A link that goes somewhere other than what its text says
 - A request for your password or other private details
 
+## Documentation
+
+- [Methodology](docs/methodology.md) — planning, lab setup, campaign components and results
+- [How to recognize a phishing email](docs/recognizing-phishing.md) — the awareness material
+- [`config.json.example`](config.json.example) — sanitized GoPhish config (no secrets)
+
 ## Safety
 
 No passwords are captured. This repository contains no credentials, database files or personal data.
